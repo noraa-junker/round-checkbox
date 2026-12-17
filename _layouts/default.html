@@ -2,7 +2,7 @@
 <html>
   <head>
     {% if page.url == "/" or page.url contains "/projects/" or page.url contains "/about/" %}
-    <title>Website of Noraa Junker-Wildi</title>
+    <title>Website of Noraa Junker</title>
     {% else %}
     <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{ site.description }}</title>
     {% endif %}
@@ -33,7 +33,7 @@
           <div class="site-info">
             {% if page.url == "/" or page.url contains "/projects/" or page.url contains "/about/" %}
             <h1 class="site-name"><a href="{{ site.baseurl }}/">Noraa Junker</a></h1>
-            <p class="site-description">Website of Noraa Junker-Wildi</p>
+            <p class="site-description">Website of Noraa Junker</p>
             {% else %}
             <h1 class="site-name"><a href="{{ site.baseurl }}/blog">{{ site.name }}</a></h1>
             <p class="site-description">{{ site.description }}</p>
